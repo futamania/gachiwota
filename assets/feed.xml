@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
   <title>推し活？キラキラすんじゃねぇ、ガチヲタしろ</title>
-  <subtitle>一人遠征も、仲間と遠征も。チケット取り・遠征・段取りを手順と数字だけで書くガチヲタ実務サイト。運気もジンクスもない。</subtitle>
+  <subtitle>一人遠征も、仲間と遠征も。チケットの取り方・遠征・段取りを、やってきた通りに書くガチヲタのブログ。運気もジンクスもない。</subtitle>
   <link href="https://futamania.github.io/gachiwota/assets/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://futamania.github.io/gachiwota/" rel="alternate" type="text/html"/>
   <id>https://futamania.github.io/gachiwota/</id>
@@ -17,7 +17,7 @@
     <updated>2026-11-28T14:59:00+09:00</updated>
     <category term="段取り"/>
     <category term="MBTI"/>
-    <summary>占いではなく段取りの傾向として読む。NT／NF／SJ／SPの4気質グループごとに、遠征スタイル、ハマりやすい失敗、対策を実務でまとめた。ENTPは一例として詳しく取り上げる。</summary>
+    <summary>占いではなく段取りの傾向として読む。NT／NF／SJ／SPの4気質グループごとに、遠征スタイル、ハマりやすい失敗、対策をまとめた。ENTPは一例として詳しく取り上げる。</summary>
   </entry>
   <entry>
     <title>仲間と遠征 ― 友達をゲットして、一緒に行く方法</title>
@@ -26,7 +26,7 @@
     <published>2026-11-28T14:57:00+09:00</published>
     <updated>2026-11-28T14:57:00+09:00</updated>
     <category term="仲間と遠征"/>
-    <summary>柱2。同行者の見つけ方、SNSやコミュニティでの募集文の型、現場での声のかけ方、初めての同行で決める5点、仲間がいる場合の遠征の組み方。</summary>
+    <summary>仲間と行く話。同行者の見つけ方、SNSで募集するときの書き方、現場での声のかけ方、初めて一緒にいくときに決める5つのこと、仲間がいる場合の予定の組み方。</summary>
   </entry>
   <entry>
     <title>一人遠征 ― 自分のペースが正解になる</title>
@@ -35,7 +35,7 @@
     <published>2026-11-28T09:00:00+09:00</published>
     <updated>2026-11-28T09:00:00+09:00</updated>
     <category term="一人遠征"/>
-    <summary>柱1。1枚申込の強み、シングルの宿の選び方、ライブ時間をコアに固定する観光ルーティング、一人で入れる店の条件、一人分の遠征費計算。</summary>
+    <summary>一人で行く話。1枚で申し込む強み、シングルの宿の選び方、ライブの時間にかぶらない観光の回り方、一人で入れる店の選び方、一人分の遠征費の計算。</summary>
   </entry>
   <entry>
     <title>チケット取り ― 一人分は、速くて拾いやすい</title>
@@ -47,12 +47,12 @@
     <summary>FC先行、プレイガイド先行、一般発売、公式リセールの順番と、決済で落ちないための準備。</summary>
   </entry>
   <entry>
-    <title>段取りと管理 ― 一人だから、仕組みで守る</title>
+    <title>段取りと管理 ― 一人だから、忘れない工夫がいる</title>
     <link href="https://futamania.github.io/gachiwota/#dandori" rel="alternate" type="text/html"/>
     <id>urn:gachiota:ops-2026-001:dandori</id>
     <published>2026-11-28T09:00:00+09:00</published>
     <updated>2026-11-28T09:00:00+09:00</updated>
     <category term="段取り"/>
-    <summary>申込・結果発表・支払い期限の3点管理と、AIに任せる作業・任せない作業の切り分け。</summary>
+    <summary>申込・結果発表・支払い期限を分けて忘れないようにすることと、AIに任せること・任せないことの分け方。</summary>
   </entry>
 </feed>
