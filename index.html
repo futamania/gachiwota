@@ -642,7 +642,90 @@ footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;colo
     <div class="buy"><span><b>商品枠</b>　価格と在庫は販売ページ側で確認。ここには固定価格を書かない。</span><span>楽天市場 / Amazon.co.jp へのリンクを設置予定</span></div>
   </article>
 
+  <style>
+  .spec-table td.name{font-weight:900}
+  .spec-table td.best{font-weight:900}
+  @media (max-width:760px){
+    .spec-table thead{display:none}
+    .spec-table,.spec-table tbody,.spec-table tr,.spec-table td{display:block;width:100%}
+    .spec-table tr{border:1px solid var(--line2);margin-bottom:14px}
+    .spec-table td{border:none;border-bottom:1px solid var(--line2);display:flex;justify-content:space-between;gap:16px;text-align:right}
+    .spec-table td::before{content:attr(data-l);font-weight:700;white-space:nowrap;text-align:left}
+    .spec-table td.name{background:var(--wash);display:block;text-align:left}
+    .spec-table td.name::before{content:none}
+    .spec-table td:last-child{border-bottom:none}
+  }
+  </style>
+
+  <div class="route" id="binoculars">
+    <div class="route-head"><div><h3>防振双眼鏡7機種比較 ― 本命はビクセン ATERA II H14×42WP</h3><p>ライブ・コンサート用。比べたのはスペックと価格だけ。感想じゃなく数字の話をする</p></div><span class="stamp small">確認</span></div>
+    <div class="route-body">
+      <p style="font-size:14.5px">結論から書く。本命は<strong>ビクセン ATERA II H14×42WP</strong>。理由は数字3つだ。<strong>14倍</strong>でドームの天井席まで届く。<strong>ひとみ径3.0mm</strong>は防振の14倍クラスで一番大きく、つまり一番明るい。<strong>防水IPX4</strong>で野外フェスでも使える。価格は129,800円（税込）。以下、選び方の軸と比較表、本命の弱点まで全部置く。持ち上げだけの記事にはしない。</p>
+      <p style="font-size:14.5px">もう1つ、管理人の見立ての土台を先に書いておく。ビクセンの3機種はフーリーマルチコート＋位相差コート＋高反射コートで、コーティングが全部盛りだ。天体望遠鏡が本業のメーカーの仕様で、光学がちゃんとしてる。この点は最後まで評価軸に入れる。</p>
+
+      <h4>選び方の軸 ― 会場で必要倍率が決まる</h4>
+      <div class="flow" role="img" aria-label="会場の種類と必要な倍率：ドーム天井席・スタジアム後方は14倍クラス、アリーナは10〜12倍、ホール・劇場は倍率より明るさと軽さ">
+        <div class="step"><b>ドーム天井席・スタジアム後方</b><span>14倍クラス。距離がある分、倍率が足りなければ顔が見えない</span></div><span class="arrow">→</span>
+        <div class="step"><b>アリーナ</b><span>10〜12倍。高倍率すぎると視界が狭くて対象を追えない</span></div><span class="arrow">→</span>
+        <div class="step"><b>ホール・劇場</b><span>倍率より明るさと軽さ。席が近い分、低倍率で足りる</span></div>
+      </div>
+
+      <h4>見るべき数字は4つ</h4>
+      <table>
+        <tr><th>数字</th><th>何の数字か</th></tr>
+        <tr><td><b>防振補正角</b></td><td>手ブレを何度まで打ち消せるか。大きいほど、体が揺れても像が止まる</td></tr>
+        <tr><td><b>ひとみ径</b></td><td>対物口径÷倍率。明るさの目安で、大きいほど暗い会場で見える。明るさの数字はひとみ径の2乗</td></tr>
+        <tr><td><b>重さ</b></td><td>公演中ずっと構える前提で見る。電池込みか別かも合わせて確認する</td></tr>
+        <tr><td><b>電池の種類と持続時間</b></td><td>何時間持つかだけじゃなく、遠征先で切れたときに買える電池かどうかまで含めて判断する</td></tr>
+      </table>
+      <p style="font-size:14.5px;margin-top:14px">特に補正角はメーカーで方式が違い、数字に差が出る。キヤノンは±0.8〜1.0度と狭い。ビクセン、ケンコー、フジノンは±3度前後ある。ライブは立って体が揺れるし、隣の人の動きも伝わる。静かに座って見る条件とは違う。補正角の広さは、その条件で効いてくる数字だ。</p>
+
+      <h4>比較表 ― 防振双眼鏡7機種</h4>
+      <table class="spec-table">
+        <thead><tr><th>機種</th><th>倍率</th><th>対物口径</th><th>実視界</th><th>ひとみ径</th><th>明るさ</th><th>重さ</th><th>防振補正角</th><th>電池・持続時間</th><th>防水</th><th>価格（税込）</th></tr></thead>
+        <tbody>
+        <tr><td class="name">ビクセン ATERA II H10×21 グレージュ</td><td data-l="倍率">10倍</td><td data-l="対物口径">21mm</td><td data-l="実視界">4.8度</td><td data-l="ひとみ径">2.1mm</td><td data-l="明るさ">4.4</td><td data-l="重さ">358g（電池別）</td><td data-l="防振補正角">約±3度</td><td data-l="電池・持続時間">単4形×2・約30時間</td><td data-l="防水">なし</td><td data-l="価格（税込）">99,000円</td></tr>
+        <tr><td class="name">ビクセン ATERA II H12×30 チャコール</td><td data-l="倍率">12倍</td><td data-l="対物口径">30mm</td><td data-l="実視界">4.2度</td><td data-l="ひとみ径">2.5mm</td><td data-l="明るさ">6.3</td><td data-l="重さ">422g（電池別）</td><td data-l="防振補正角">約±3度</td><td data-l="電池・持続時間">単4形×2・約30時間</td><td data-l="防水">なし</td><td data-l="価格（税込）">110,000円</td></tr>
+        <tr><td class="name">キヤノン BINOCULARS 10×30 IS II</td><td data-l="倍率">10倍</td><td data-l="対物口径">30mm</td><td data-l="実視界">6.0度</td><td data-l="ひとみ径">3.0mm</td><td data-l="明るさ">9.0</td><td data-l="重さ">600g（電池別）</td><td data-l="防振補正角">±1.0度</td><td data-l="電池・持続時間">単3形×2・約9時間</td><td data-l="防水">なし</td><td data-l="価格（税込）">105,050円</td></tr>
+        <tr><td class="name">キヤノン BINOCULARS 12×36 IS III</td><td data-l="倍率">12倍</td><td data-l="対物口径">36mm</td><td data-l="実視界">5.0度</td><td data-l="ひとみ径">3.0mm</td><td data-l="明るさ">9.0</td><td data-l="重さ">660g（電池別）</td><td data-l="防振補正角">±0.8度</td><td data-l="電池・持続時間">単3形×2・約9時間</td><td data-l="防水">なし</td><td data-l="価格（税込）">134,750円</td></tr>
+        <tr><td class="name">ケンコー VCスマート 14×30 Cellarto II</td><td data-l="倍率">14倍</td><td data-l="対物口径">30mm</td><td data-l="実視界">3.7度</td><td data-l="ひとみ径">2.1mm</td><td data-l="明るさ">4.4</td><td data-l="重さ">462g</td><td data-l="防振補正角">±3度</td><td data-l="電池・持続時間">単3形×1・連続約28時間</td><td data-l="防水">なし</td><td data-l="価格（税込）">110,000円</td></tr>
+        <tr><td class="name">富士フイルム FUJINON テクノスタビ TS-12X28 WP</td><td data-l="倍率">12倍</td><td data-l="対物口径">28mm</td><td data-l="実視界">4.2度</td><td data-l="ひとみ径">2.3mm</td><td data-l="明るさ">5.4</td><td data-l="重さ">485g（電池含まず）</td><td data-l="防振補正角">±3度</td><td data-l="電池・持続時間">CR2×1・約30時間</td><td data-l="防水">IPX7</td><td data-l="価格（税込）">88,000円</td></tr>
+        <tr><td class="name">ビクセン ATERA II H14×42WP ブラック（本命）</td><td data-l="倍率">14倍</td><td data-l="対物口径">42mm</td><td data-l="実視界">3.8度</td><td data-l="ひとみ径">3.0mm</td><td data-l="明るさ">8.3</td><td data-l="重さ">559g（電池別）</td><td data-l="防振補正角">約±2度</td><td data-l="電池・持続時間">単4形×2・約30時間</td><td data-l="防水">IPX4</td><td data-l="価格（税込）">129,800円</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:13px;color:var(--sub);margin-top:10px">スペックは各メーカー公式ページの公表値。価格は2026年11月28日夜、ヨドバシ.com／ビックカメラ.comで確認した税込価格で、在庫状況もその時点のもの。価格と在庫は変わるので、買う前にリンク先で確認すること。</p>
+
+      <h4>機種ごとの評価 ― 向き・不向きだけ書く</h4>
+      <p style="font-size:14.5px"><b>ビクセン ATERA II H10×21</b> ― 358gで7機種最軽量。ホール・劇場の近さならこれで足りる。ひとみ径2.1mmと暗く、ドームの奥には倍率も明るさも足りない。軽さだけが欲しい人の機種だ。<br><a href="https://www.yodobashi.com/product/100000001006958878/" target="_blank" rel="noopener">価格確認：ヨドバシ.com 商品ページ（99,000円、在庫残少）</a>／<a href="https://www.vixen.co.jp/product/11511_2/" target="_blank" rel="noopener">出典：ビクセン公式スペック</a></p>
+      <p style="font-size:14.5px"><b>ビクセン ATERA II H12×30</b> ― 12倍で422g。倍率と軽さのバランスは7機種で一番いい。アリーナ中心ならこれで足りる。弱点は防水なしの1点だけ。<br><a href="https://www.yodobashi.com/product/100000001006958879/" target="_blank" rel="noopener">価格確認：ヨドバシ.com 商品ページ（110,000円、在庫あり）</a>／<a href="https://www.vixen.co.jp/product/11512_9/" target="_blank" rel="noopener">出典：ビクセン公式スペック</a></p>
+      <p style="font-size:14.5px"><b>キヤノン BINOCULARS 10×30 IS II</b> ― 実視界6.0度は7機種で一番広く、像の滑らかさには定評がある。ただし補正角±1.0度、電池約9時間、600g。この3つがライブ用途では弱点になる。<br><a href="https://www.yodobashi.com/product/100000001002738170/" target="_blank" rel="noopener">価格確認：ヨドバシ.com 商品ページ（105,050円、在庫残少）</a>／<a href="https://personal.canon.jp/product/binoculars/lineup/10x30is2/spec" target="_blank" rel="noopener">出典：キヤノン公式スペック</a></p>
+      <p style="font-size:14.5px"><b>キヤノン BINOCULARS 12×36 IS III</b> ― ひとみ径3.0mm・明るさ9.0と光学の数字は高い。補正角±0.8度は7機種で最小、660gは最重量、134,750円は最高額。座って見る用途向きで、立つライブには向かない。<br><a href="https://www.yodobashi.com/product/100000001002738169/" target="_blank" rel="noopener">価格確認：ヨドバシ.com 商品ページ（134,750円、在庫残少）</a>／<a href="https://personal.canon.jp/product/binoculars/lineup/12x36is3/spec" target="_blank" rel="noopener">出典：キヤノン公式スペック</a></p>
+      <p style="font-size:14.5px"><b>ケンコー VCスマート 14×30 Cellarto II</b> ― 2026年9月発売の現行機で、旧14×30は生産終了。14倍で462gと軽く、補正±3度もある。ひとみ径2.1mmが弱点で、暗い会場では不利になる。<br><a href="https://www.yodobashi.com/product/100000001010176205/" target="_blank" rel="noopener">価格確認：ヨドバシ.com 商品ページ（110,000円、在庫残少）</a>／<a href="https://www.kenko-tokina.co.jp/optics/binoculars/vc/smart_14x30_cellarto2.html" target="_blank" rel="noopener">出典：ケンコー・トキナー公式スペック</a></p>
+      <p style="font-size:14.5px"><b>富士フイルム FUJINON テクノスタビ TS-12X28 WP</b> ― 88,000円で7機種最安、防水IPX7も最強クラス。実務上の弱点は電池のCR2で、遠征先のコンビニではまず買えない。予備を先に用意する前提の機種だ。ビックカメラでは取り寄せで、即納在庫はなかった。<br><a href="https://www.biccamera.com/bc/item/12895905/" target="_blank" rel="noopener">価格確認：ビックカメラ.com 商品ページ（88,000円、取り寄せ）</a>／<a href="https://www.fujifilm.com/jp/ja/consumer/binoculars/technostabi/specifications" target="_blank" rel="noopener">出典：富士フイルム公式スペック</a></p>
+      <p style="font-size:14.5px"><b>ビクセン ATERA II H14×42WP</b> ― 本命。14倍・ひとみ径3.0mm・防水IPX4の組み合わせは7機種でこれだけ。弱点は次の節にまとめた。<br><a href="https://www.yodobashi.com/product/100000001006958880/" target="_blank" rel="noopener">価格確認：ヨドバシ.com 商品ページ（129,800円、在庫あり。ビックカメラ.comでも同額）</a>／<a href="https://www.vixen.co.jp/product/11513_6/" target="_blank" rel="noopener">出典：ビクセン公式スペック</a></p>
+
+      <h4>本命 H14×42WP の弱点も、数字で書いておく</h4>
+      <ul class="checklist">
+        <li><b>補正角は約±2度。</b>兄弟機のH10×21・H12×30（約±3度）より狭い。14倍・口径42mmの設計とのトレードオフだ。</li>
+        <li><b>559gは最軽量ではない。</b>最軽量はH10×21の358gで、200g差がある。公演中ずっと構えるなら、この差は効く。</li>
+        <li><b>実視界3.8度は狭い。</b>動きの速い対象を追うには慣れが要る。視界の広さで選ぶならキヤノン10×30 IS IIの6.0度が上だ。</li>
+        <li><b>価格129,800円は14倍クラスで最高額。</b>7機種全体でもキヤノン12×36 IS III（134,750円）に次ぐ高さで、安さで選ぶ機種ではない。</li>
+      </ul>
+
+      <h4>用途別の代替指名 ― 本命が合わない場合</h4>
+      <table>
+        <tr><th>条件</th><th>指名</th><th>弱点まで含めた理由</th></tr>
+        <tr><td><b>軽さ最優先</b></td><td>ビクセン ATERA II H12×30（422g）</td><td>12倍までで足りる会場が中心なら、本命より137g軽く19,800円安い。防水なしだけ受け入れること</td></tr>
+        <tr><td><b>価格を抑える</b></td><td>フジノン TS-12X28 WP（88,000円）</td><td>最安で防水IPX7。ただし取り寄せ納期がかかるのと、CR2電池がコンビニで買いにくい点が実務上の弱点。予備電池を先に買う段取りが要る</td></tr>
+        <tr><td><b>アリーナ中心で視界の広さ</b></td><td>キヤノン 10×30 IS II（実視界6.0度）</td><td>広い視界で対象を追いやすい。ただし補正角±1.0度と電池約9時間が弱点。2daysなら電池の予備は必須だ</td></tr>
+      </table>
+      <p class="note" style="margin-top:16px">まとめると、ドームとスタジアムまで守備範囲に入れるなら H14×42WP、アリーナとホールが中心なら H12×30 か 10×30 IS II、という分け方になる。会場の内訳で決めること。</p>
+    </div>
+    <div class="buy"><span><b>商品枠</b>　価格と在庫は上の価格確認リンク先で確認。ここには固定価格を書かない。</span><span>楽天市場へのリンクを設置予定</span></div>
+  </div>
+
   <div class="arts">
+    <a class="art" href="#binoculars"><span class="cat">アイテム／比較</span><span><h3>防振双眼鏡7機種比較 ― 本命はビクセン ATERA II H14×42WP、弱点も数字で書く</h3><p>ライブ用の防振双眼鏡7機種を、倍率・ひとみ径・補正角・重さ・電池・価格で比べた。本命の弱点と、用途別の代替指名まで置いてある。</p><div class="meta">防振双眼鏡 / ビクセン・キヤノン・ケンコー・フジノン</div></span></a>
     <a class="art" href="#item"><span class="cat">アイテム</span><span><h3>現場用ポーチの中身を固定すると、忘れ物が減る</h3><p>チケット確認用の端末、バッテリー、ケーブル、耳栓、現金の小銭。中身を写真ではなく一覧で固定する。</p><div class="meta">現場装備 / ポーチ</div></span></a>
     <a class="art" href="#item"><span class="cat">アイテム</span><span><h3>円盤とパンフの収納は、混ぜない方が後で楽</h3><p>検索のしやすさは仕切りの数で決まる。データベース側の番号と箱の番号を一致させる管理方法。</p><div class="meta">収納 / 管理</div></span></a>
   </div>
