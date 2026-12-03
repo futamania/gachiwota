@@ -63,7 +63,7 @@ header{background:#0a0a0a;color:#f2efe8;border-bottom:8px solid var(--red);backg
 .doc-bar span{padding:8px 14px 8px 0;margin-right:14px;border-right:1px solid #3a3a3a;padding-right:14px}
 .doc-bar span:last-child{border-right:none}
 .doc-bar b{color:#fff}
-.hd{padding:30px 0 0;position:relative}
+.hd{padding:52px 0 0;position:relative}
 .hd .site{font-weight:900;font-size:clamp(40px,9vw,72px);letter-spacing:.01em;line-height:1.08;margin:0}
 .kawaii{font-family:'Cherry Bomb One','Mochiy Pop One','Hiragino Maru Gothic ProN',sans-serif;font-weight:400;font-size:1.18em;color:#ff7cc0;letter-spacing:.03em;-webkit-text-stroke:2.5px #fff;paint-order:stroke fill;text-shadow:2px 2px 0 #ff4fa3,-2px 2px 0 #ff4fa3,2px -1px 0 #ff4fa3,0 4px 0 #ff4fa3,0 8px 18px rgba(255,79,163,.55)}
 .kawaii-kira{font-size:1.24em;display:inline-block;transform:rotate(-1.5deg) translateY(-.02em)}
@@ -86,16 +86,40 @@ header{background:#0a0a0a;color:#f2efe8;border-bottom:8px solid var(--red);backg
 nav{border-top:1px solid #444;display:flex;flex-wrap:wrap;background:#0a0a0a}
 nav a{color:#f2efe8;text-decoration:none;font-size:13px;font-weight:700;padding:12px 14px 12px 0;margin-right:10px;min-height:44px;display:inline-flex;align-items:center;font-family:ui-monospace,Menlo,monospace;letter-spacing:.04em}
 nav a:hover{color:#ff5a73;text-decoration:underline}
-/* sections */
-section{margin:80px 0}
-h2{font-size:clamp(24px,4vw,30px);line-height:1.35;margin:0 0 8px;font-weight:900;border-top:5px solid var(--line);padding-top:0;position:relative}
-h2 i{font-style:normal;color:#fff;background:var(--ink);font-family:ui-monospace,Menlo,monospace;font-size:12px;display:inline-block;letter-spacing:.14em;margin-bottom:12px;padding:5px 10px;font-weight:700}
+/* sections — 見出し前に余白を大きく取り、塊ごとに分断する */
+section{margin:128px 0 96px;scroll-margin-top:24px}
+section:first-of-type{margin-top:72px}
+h2{font-size:clamp(26px,4.4vw,32px);line-height:1.35;margin:0 0 16px;font-weight:900;border-top:6px solid var(--line);padding-top:34px;position:relative;scroll-margin-top:20px}
+h2 i{font-style:normal;color:#fff;background:var(--ink);font-family:ui-monospace,Menlo,monospace;font-size:12px;display:inline-block;letter-spacing:.14em;margin-bottom:16px;padding:5px 10px;font-weight:700}
 @media (prefers-color-scheme: dark){h2 i{background:#ece9e2;color:#141414}}
-h2{padding-top:14px}
-h3{font-size:19px;margin:0 0 8px;line-height:1.5;font-weight:900}
-h4{font-size:15px;margin:22px 0 8px;font-weight:900;border-bottom:2px solid var(--line);padding-bottom:6px}
+h3{font-size:19px;margin:0 0 10px;line-height:1.5;font-weight:900}
+h4{font-size:16px;margin:44px 0 14px;font-weight:900;border-bottom:2px solid var(--line);padding-bottom:8px}
 h4 .n{font-family:ui-monospace,Menlo,monospace;color:var(--red);margin-right:8px}
-.lede{color:var(--sub);max-width:42em;margin:0 0 28px}
+.lede{color:var(--sub);max-width:42em;margin:0 0 20px;font-size:15.5px;line-height:1.9}
+/* 結論を先に置くボックス */
+.conclusion{border:2px solid var(--line);background:var(--ink);color:var(--bg);padding:18px 20px;margin:0 0 32px;display:flex;gap:16px;align-items:flex-start}
+@media (prefers-color-scheme: dark){.conclusion{background:#ece9e2;color:#141414}}
+.conclusion-label{flex:0 0 auto;background:var(--red);color:#fff;font-weight:900;font-size:13px;letter-spacing:.12em;padding:4px 10px;line-height:1.4;margin-top:2px}
+.conclusion p{margin:0;font-weight:700;font-size:15.5px;line-height:1.75}
+.conclusion p span{font-weight:400;opacity:.88;font-size:14.5px;display:block;margin-top:4px}
+.conclusion.light{background:var(--paper);color:var(--ink)}
+@media (prefers-color-scheme: dark){.conclusion.light{background:var(--paper);color:var(--ink)}}
+/* ページ全体の結論まとめ */
+.top-conclusions{margin-top:56px !important}
+.quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--line);background:var(--paper)}
+.quick-grid a{display:block;padding:20px 20px 18px;text-decoration:none;border-bottom:1px solid var(--line2)}
+.quick-grid a:nth-child(odd){border-right:1px solid var(--line2)}
+.quick-grid a:nth-last-child(-n+2){border-bottom:none}
+.quick-grid a:hover h3{text-decoration:underline}
+.quick-grid .q-cat{font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.12em;color:var(--red);font-weight:700;display:block;margin-bottom:6px}
+.quick-grid h3{font-size:16px;margin:0 0 6px}
+.quick-grid p{font-size:13.5px;color:var(--sub);margin:0;line-height:1.7}
+@media (max-width:760px){.quick-grid{grid-template-columns:1fr}.quick-grid a:nth-child(odd){border-right:none}.quick-grid a{border-bottom:1px solid var(--line2) !important}.quick-grid a:last-child{border-bottom:none !important}}
+/* 塊の分断を強める */
+.route{margin-top:48px !important}
+.route-body h4:first-child{margin-top:8px}
+.art{padding:24px 0 !important}
+.arts{margin-top:8px}
 p{margin:0 0 14px}
 /* manifesto */
 .manifesto{background:var(--paper);border:2px solid var(--line);padding:26px 24px;position:relative;background-image:linear-gradient(var(--line2) 1px,transparent 1px);background-size:100% 32px;background-position:0 10px}
@@ -185,12 +209,16 @@ th{background:var(--wash);white-space:nowrap;font-weight:700}
 /* admin */
 .admin{display:grid;grid-template-columns:180px 1fr;gap:24px}
 .admin .face{border:1px solid var(--line);background:var(--wash);padding:18px;font-family:ui-monospace,Menlo,monospace;font-size:13px;line-height:2}
-footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;color:var(--sub);font-size:13px}
+footer{border-top:3px solid var(--line);margin-top:120px;padding:36px 0 56px;color:var(--sub);font-size:13px}
 @media (max-width:760px){
   .spec{grid-template-columns:1fr 1fr}.spec div{border-bottom:1px solid #333}
   .hd-stamp{top:auto;bottom:-6px;right:0}
   .doc-bar span{border-right:none;margin-right:8px;padding-right:0}
-  section{margin:52px 0}
+  section{margin:88px 0 72px}
+  section:first-of-type{margin-top:48px}
+  h2{padding-top:26px}
+  h4{margin-top:36px}
+  .conclusion{flex-direction:column;gap:10px;padding:16px}
   .pillars{grid-template-columns:1fr}.pillar+.pillar{border-left:none;border-top:1px solid var(--line2)}
   .ng{grid-template-columns:1fr}.ng div+div{border-left:none;border-top:1px solid var(--line2)}
   .calc-grid{grid-template-columns:1fr 1fr}
@@ -222,6 +250,7 @@ footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;colo
       </div>
     </div>
     <nav aria-label="目次">
+      <a href="#quick-h">結論だけ先に</a>
       <a href="#pillars-h">一人か、仲間とか</a>
       <a href="#ticket">チケットの取り方</a>
       <a href="#ensei">一人遠征</a>
@@ -240,8 +269,23 @@ footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;colo
 
 <main class="wrap">
 
+<section class="top-conclusions" aria-labelledby="quick-h">
+  <h2 id="quick-h"><i>結論だけ先に</i>忙しい人はここだけ読めばいい</h2>
+  <p class="lede">このページは長い。だから結論を全部、最初に置く。詳しい理由と手順は、それぞれの見出しの下に分けてある。必要な所だけ開けばいい。</p>
+  <div class="conclusion"><span class="conclusion-label">全体の結論</span><p>当落も遠征の成否も、運じゃない。締切を落とさないことと、先に決めておくことだけでほぼ決まる。<span>一人でも仲間とでも、やることは同じだ。申し込む前に決める。取れた日に宿と交通を押さえる。当日は迷わない。</span></p></div>
+  <div class="quick-grid">
+    <a href="#ticket"><span class="q-cat">チケット</span><h3>1枚で拾え。決済で落とすな</h3><p>端席・単席・戻りは1枚申込が一番拾いやすい。カードと本人認証は申込む前に確認する。</p></a>
+    <a href="#ensei"><span class="q-cat">一人遠征</span><h3>宿は駅近シングル、帰りは逆算</h3><p>終演＋規制退場＋移動を見込んで帰りの便を決める。観光と食事は動線の上だけ。</p></a>
+    <a href="#nakama"><span class="q-cat">仲間と遠征</span><h3>揉めるかどうかは事前に決まる</h3><p>待ち合わせ・費用・申込分担・連絡・キャンセルの5点だけ、申し込む前に決める。</p></a>
+    <a href="#mbti"><span class="q-cat">MBTI別</span><h3>性格は直さない。先に手を打つ</h3><p>締切を忘れるならアラームを2重に、考えすぎるなら比較の打ち切り時刻を決める。</p></a>
+    <a href="#item"><span class="q-cat">持ち物</span><h3>本命はビクセン H14×42WP</h3><p>14倍・ひとみ径3.0mm・防水IPX4は7機種でこれだけ。弱点も数字で下に書いた。</p></a>
+    <a href="#dandori"><span class="q-cat">段取り</span><h3>期限は3種類に分ける</h3><p>申込・結果発表・支払いを混ぜると支払い期限を落とす。分けて管理する。</p></a>
+  </div>
+</section>
+
 <section aria-labelledby="stance">
   <h2 id="stance"><i>はじめに</i>まず言っておくこと</h2>
+  <div class="conclusion"><span class="conclusion-label">結論</span><p>感想は書かない。締切と金額と手順だけ置く。<span>運気とジンクスの話もしない。それで判断できないことは、未確認と書く。</span></p></div>
   <div class="manifesto">
     <p><strong>緩いけど、人生かけてる。</strong>それだけ。</p>
     <p>「推し活」で全部まとめられると、取るための準備も遠征の段取りもなかったことになる。それが気に食わない。だから感想は書かない。締切と金額と手順だけ。</p>
@@ -251,6 +295,7 @@ footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;colo
 
 <section aria-labelledby="pillars-h">
   <h2 id="pillars-h"><i>目次</i>遠征は一人で行くか、仲間と行くかで全然違う</h2>
+  <div class="conclusion"><span class="conclusion-label">結論</span><p>一人か仲間かで、決めることが変わる。だから分けて読む。<span>チケット・持ち物・段取りは共通。一人遠征と仲間遠征は別々に書いた。自分が行く方だけ読めばいい。</span></p></div>
   <p class="lede">行き方は2つ。気分と公演と財布で決まる。だから分けて書いた。チケットの取り方も、持ち物も、段取りも、どっちで行くときにも使う。</p>
 
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--line);margin-bottom:28px" class="two-pillars">
@@ -293,6 +338,7 @@ footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;colo
 
 <section id="ticket" aria-labelledby="ticket-h">
   <h2 id="ticket-h"><i>チケット</i>チケット取り ― 一人分は、速くて拾いやすい</h2>
+  <div class="conclusion"><span class="conclusion-label">結論</span><p>1枚申込で拾え。外れたら次の締切に即動け。<span>FC先行 → プレイガイド先行 → 一般 → 公式リセールの順に、締切を先に並べておくのが全てだ。</span></p></div>
   <p class="lede">ここは運の話じゃない。締切を落としたら終わりだ。一人分は調整ゼロで即動ける。それだけでだいぶ違う。</p>
   <div class="arts" data-group="ticket">
     <a class="art" href="#ticket"><span class="cat">チケット／一人</span><span><h3>1枚申込の強み ― 端席・単席・戻りチケットを拾う</h3><p>2枚並びがゼロでも、端の1席だけ残ってることは普通にある。公式リセールも一般の戻りも同じ。並びにこだわらなければ拾える。そこを使う。</p><div class="meta">1枚申込 / リセール</div></span></a>
@@ -305,6 +351,7 @@ footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;colo
 
 <section id="ensei" aria-labelledby="ensei-h">
   <h2 id="ensei-h"><i>一人遠征</i>一人遠征 ― 自分のペースが正解になる</h2>
+  <div class="conclusion"><span class="conclusion-label">結論</span><p>宿は駅近シングル。帰りの便は終演から逆算。観光と食事は動線上だけ。<span>費用は交通・宿・現地の3つに分けて先に上限を切る。下の計算で一人分の合計が出る。</span></p></div>
   <p class="lede">交通と宿は順番で値段が変わる。先に宿だけ押さえて交通で詰む、とか普通に起きる。一人は組み替えが速い。当日、自分の判断だけで全部動かせる。感想じゃなく行程の話をする。</p>
   <div class="arts" data-group="ensei">
     <a class="art" href="#ensei"><span class="cat">一人遠征</span><span><h3>一人遠征の宿はシングルで決める ― 駅近・遅着OK・朝食は付けない判断も含む</h3><p>会場最寄りが満室でも、2駅先の駅近シングルなら空いてることがある。終演が21:30ならチェックインは22:30過ぎになる。遅着OKかどうかで宿が決まる。朝食は付けない。どうせ寝坊する。</p><div class="meta">宿 / シングル</div></span></a>
@@ -336,6 +383,7 @@ footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;colo
   <div class="route" id="route">
     <div class="route-head"><div><h3>遠征先で観光したいなら ― ライブの時間だけは動かせない</h3><p>ライブの前後で回る。一人なら当日に変えても誰にも迷惑かけない</p></div><span class="stamp small">済</span></div>
     <div class="route-body">
+      <div class="conclusion light"><span class="conclusion-label">この章の結論</span><p>先にライブを固定する。寄り道は「次に行く場所に近づく方向」だけ。<span>空き時間の長さで回れる範囲が機械的に決まる。表で分けたので、自分の空き時間の行だけ見ればいい。</span></p></div>
       <p style="font-size:14.5px">観光を「ついで」で入れると大体失敗する。遅れるか、どこも回れずに終わるか、どっちか。先にライブを固定すれば話は早い。空き時間に何が入るか、機械的に決まる。一人はここが楽。疲れたら切る。気になったら寄る。誰にも聞かなくていい。</p>
       <div class="flow" role="img" aria-label="観光の回り方：ライブの時間を先に決めて、開演前、終演後、翌日に分けて回る">
         <div class="step"><b>ライブの前</b><span>会場に近づく方向にだけ動く。宿 → 観光地 → 会場の順で、逆走しない</span></div><span class="arrow">→</span>
@@ -378,6 +426,7 @@ footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;colo
   <div class="route" id="food">
     <div class="route-head"><div><h3>一人で食う、うまいもの ― 打ち上げの店も先に決めておく</h3><p>終演してから探し始めると遅い。一人で入りやすい店を先に決めておく</p></div><span class="stamp small">確認</span></div>
     <div class="route-body">
+      <div class="conclusion light"><span class="conclusion-label">この章の結論</span><p>店は終演後に探さない。チケットが取れた日に1軒決める。<span>条件は4つだけ。動線上にある／開演を壊さない／営業時間が合う／一人で入りやすい。</span></p></div>
       <h4>一人でも入りやすくて、ちゃんとうまい店の選び方</h4>
       <p style="font-size:14.5px">「地元でしか食えない」は理由にならない。遠征では味の前に行程だ。開演に間に合わない店は、うまくても候補から落ちる。一人は有利だよ。カウンター1席なら滑り込めるし、1名で案内が早い店もある。下の4条件を全部通った店だけ残す。</p>
       <table>
@@ -413,6 +462,7 @@ footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;colo
 
 <section id="nakama" aria-labelledby="nakama-h">
   <h2 id="nakama-h"><i>仲間と</i>仲間と遠征 ― 友達をゲットして、一緒に行く方法</h2>
+  <div class="conclusion"><span class="conclusion-label">結論</span><p>仲間は「見つかる状態」を作って探す。申し込む前に5点だけ決める。<span>待ち合わせ／費用分担／申込分担／連絡手段／キャンセル時。この5点が決まっていれば、初同行でもほぼ揉めない。</span></p></div>
   <p class="lede">一人遠征は楽しい。それは変わらない。でも連番で入りたい日もあるし、車代を割り勘したい日もある。終演後に「あの曲やばかった」って言いたい日もあるじゃん。そのための話だ。一人を否定しない。行き方を増やすだけ。</p>
 
   <div class="arts">
@@ -458,6 +508,7 @@ footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;colo
   <div class="route" id="nakama-first">
     <div class="route-head"><div><h3>初めて誰かと行くとき、申し込む前に決めておく5つのこと</h3><p>楽しいかどうかは当日決まるけど、揉めるかどうかは先に決めたことで決まる</p></div><span class="stamp small">済</span></div>
     <div class="route-body">
+      <div class="conclusion light"><span class="conclusion-label">この章の結論</span><p>申し込む前に5点だけ、短文で確認し合う。それで終わり。<span>待ち合わせ／費用分担／申込分担／連絡手段／キャンセル時。決めたらメモに残す。</span></p></div>
       <p style="font-size:14.5px">初めて誰かと行くとき、一番大事なのは仲良くなれるかどうかじゃない。決め事ができているかどうかだ。下の5点を、申し込みより前に短文で確認し合う。それだけで当日のストレスはだいぶ減る。</p>
       <table>
         <tr><th>決め事</th><th>決める内容 ― 例</th><th>決めないと起きること</th></tr>
@@ -509,6 +560,7 @@ footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;colo
 
 <section id="mbti" aria-labelledby="mbti-h">
   <h2 id="mbti-h"><i>性格別</i>MBTIタイプ別の遠征のやり方 ― 占いじゃなく、段取りの癖の話</h2>
+  <div class="conclusion"><span class="conclusion-label">結論</span><p>性格は直さない。詰まる場所にだけ先に手を打つ。<span>NTは比較の打ち切り、NFは希望を先に文章で出す、SJは空き時間を1枠入れる、SPはアラームと即予約を自動化する。</span></p></div>
   <p class="lede">占いじゃない。「ENTPは当選しやすい」とか、そういう話はここではしない。MBTIは確認用のメモみたいなものだ。自分がどこで詰まるか、先に分かれば対策が置ける。合わない行は捨てていい。</p>
   <p class="note" style="margin-bottom:24px">読み方：まず気質グループ（NT／NF／SJ／SP）で大づかみに見て、次に自分のタイプの行だけ拾う。対策は「性格を変える」じゃなく「先に手を打つ」が原則だ。</p>
 
@@ -602,6 +654,7 @@ footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;colo
 
 <section id="item" aria-labelledby="item-h">
   <h2 id="item-h"><i>持ち物</i>持ち物と収納 ― 一人で持てる量が上限</h2>
+  <div class="conclusion"><span class="conclusion-label">結論</span><p>収納は内寸で選ぶ。防振双眼鏡の本命はビクセン ATERA II H14×42WP。<span>理由は14倍・ひとみ径3.0mm・防水IPX4の組み合わせが7機種でこれだけだから。弱点と代替指名も下に分けて置いた。</span></p></div>
   <p class="lede">道具は型番と寸法で選ぶしかない。持つのは自分ひとりだ。重いと普通に死ぬ。使ってない物の使用感は書かない。理由と仕様だけ書く。</p>
 
   <div class="sizebox" style="margin-bottom:28px">
@@ -660,6 +713,7 @@ footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;colo
   <div class="route" id="binoculars">
     <div class="route-head"><div><h3>防振双眼鏡7機種比較 ― 本命はビクセン ATERA II H14×42WP</h3><p>ライブ・コンサート用。比べたのはスペックと価格だけ。感想じゃなく数字の話をする</p></div><span class="stamp small">確認</span></div>
     <div class="route-body">
+      <div class="conclusion light"><span class="conclusion-label">この章の結論</span><p>本命はビクセン ATERA II H14×42WP。合わない人向けの代替も分けて置いた。<span>ドーム・スタジアムまで行くなら本命、アリーナ中心なら H12×30、価格優先ならフジノン TS-12X28 WP。</span></p></div>
       <p style="font-size:14.5px">結論から書く。本命は<strong>ビクセン ATERA II H14×42WP</strong>。理由は数字3つだ。<strong>14倍</strong>でドームの天井席まで届く。<strong>ひとみ径3.0mm</strong>は防振の14倍クラスで一番大きく、つまり一番明るい。<strong>防水IPX4</strong>で野外フェスでも使える。価格は129,800円（税込）。以下、選び方の軸と比較表、本命の弱点まで全部置く。持ち上げだけの記事にはしない。</p>
       <p style="font-size:14.5px">もう1つ、管理人の見立ての土台を先に書いておく。ビクセンの3機種はフーリーマルチコート＋位相差コート＋高反射コートで、コーティングが全部盛りだ。天体望遠鏡が本業のメーカーの仕様で、光学がちゃんとしてる。この点は最後まで評価軸に入れる。</p>
 
@@ -733,6 +787,7 @@ footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;colo
 
 <section id="dandori" aria-labelledby="dandori-h">
   <h2 id="dandori-h"><i>段取り</i>段取りと管理 ― 一人だから、忘れないようにする</h2>
+  <div class="conclusion"><span class="conclusion-label">結論</span><p>期限は申込・結果発表・支払いの3種類に分けて管理する。<span>AIに任せるのは抜き出しと下書きだけ。申込の最終確認と決済は自分でやる。</span></p></div>
   <p class="lede">落ちる理由、だいたい期限だ。運じゃない、忘れただけ。一人は自由な代わりに確認も全部自分になる。気合いじゃなく先に手を打つしかない。</p>
 
   <div class="flow" role="img" aria-label="期限管理の流れ：申込期限、結果発表、支払い期限、発券、当日の順に一人で管理する">
@@ -758,6 +813,7 @@ footer{border-top:3px solid var(--line);margin-top:80px;padding:28px 0 48px;colo
 
 <section id="admin" aria-labelledby="admin-h">
   <h2 id="admin-h"><i>管理人</i>管理人について ― 管理人：ヘポコスキノフ</h2>
+  <div class="conclusion"><span class="conclusion-label">結論</span><p>書いてるのはヘポコスキノフひとり。小学生からうん十年、遠征は基本一人。<span>感想じゃなく、やってきた段取りをそのまま置いているサイトだ。</span></p></div>
   <div class="admin">
     <div class="face">管理人<br><span style="font-size:20px;font-weight:900;letter-spacing:.02em">ヘポコスキノフ</span><br>――<br>小学生から<br>うん十年<br>ガチヲタ継続中<br>緩いけど<br>人生かけてる<br>遠征は基本一人</div>
     <div>
